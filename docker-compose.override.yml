@@ -1,0 +1,5 @@
+version: '3'
+
+services:
+  medical-bid-api:
+    command: npm run dev
